@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hiba Allah Atourabi</h1>
+<h1 align="center">Hi 👋, I'm Hibat Allah Atourabi</h1>
 
 <h3 align="center">
 Big Data & AI Engineering Student | Machine Learning • NLP • Data Science • Python
