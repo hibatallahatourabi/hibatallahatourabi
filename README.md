@@ -1,184 +1,158 @@
-<h1 align="center">Hi 👋, I'm Hibat Allah Atourabi</h1>
+# 👋 Hi, I'm Hibat Allah Atourabi
 
-<h3 align="center">
-Big Data & AI Engineering Student | Machine Learning • NLP • Data Science • Python
-</h3>
+### Big Data & AI Engineering Student | Aspiring AI/ML Engineer
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=850&lines=Building+AI+and+Machine+Learning+projects;Natural+Language+Processing+%7C+Sentiment+Analysis;Python+%7C+Data+Science+%7C+Big+Data;Always+learning+and+building+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Solutions;Working+with+NLP+%26+Data+Engineering;Turning+Data+into+Meaningful+Insights" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hibatallahatourabi&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Big%20Data%20%26%20AI-blue?style=flat" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=hibatallahatourabi&label=Profile%20Views&color=8B5CF6&style=flat-square" />
 </p>
 
 ---
 
-# 👩‍💻 About Me
+## 👩‍💻 About Me
 
-🎓 Big Data & Artificial Intelligence Engineering student at **Université Internationale de Rabat (UIR)**.
+I'm a fourth-year **Big Data & Artificial Intelligence Engineering student** at [Université Internationale de Rabat (UIR)](https://www.uir.ac.ma/), Morocco.
 
-💡 Passionate about Artificial Intelligence, Machine Learning, Natural Language Processing, and Data Science.
+I'm interested in building intelligent systems that combine data, machine learning, and software engineering to solve real-world problems.
 
-🚀 Currently working on AI projects involving sentiment analysis, data preprocessing, and machine learning.
+My main areas of interest are:
 
-🌱 Always learning new technologies and building practical projects.
+- 🤖 Artificial Intelligence & Machine Learning
+- 🧠 Deep Learning & Model Development
+- 💬 Natural Language Processing (NLP)
+- 📊 Data Science & Analytics
+- 🏗️ Big Data & Data Engineering
+- ☁️ Data Infrastructure & Cloud Technologies
 
----
-
-# 🚀 Current Project
-
-## 🇲🇦 Moroccan Sentiment Analysis
-
-Currently developing an NLP project focused on **Moroccan Darija & Arabizi sentiment analysis**.
-
-Main tasks include:
-
-- 📊 Data collection from social media
-- 🧹 Data preprocessing & cleaning
-- 🤖 Sentiment classification
-- 📈 AI model comparison
-- 🔄 JSON/API processing
-- 📋 Performance evaluation
+I enjoy exploring new technologies, experimenting with data-driven solutions, and turning theoretical concepts into practical projects.
 
 ---
 
-# 🛠 Tech Stack
+## 🚀 What I'm Working On
 
-<p align="left">
+**🇲🇦 Moroccan Darija & Arabizi NLP**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,javascript,git,github,vscode,mysql" />
+Exploring Natural Language Processing for Moroccan social media content, with a focus on:
 
-</p>
-
-### Libraries & Tools
-
-- Pandas
-- NumPy
-- Scikit-Learn
-- Jupyter Notebook
-- JSON
-- REST APIs
+- Darija and Arabizi language detection
+- Social media data collection and preprocessing
+- Sentiment analysis and classification
+- NLP model experimentation and benchmarking
+- Keyword extraction and text analysis
+- API integration and data visualization
 
 ---
 
-# 💻 Programming Languages
+## 🧩 Featured Projects
 
-- Python
-- SQL
-- Java
-- C
-- HTML
-- CSS
-- JavaScript
-- php
+### 💬 Moroccan Sentiment Analysis
+NLP and machine learning approaches for understanding sentiment in Moroccan Darija and Arabizi social media content.
 
----
+**Technologies:** Python · NLP · Transformers · Scikit-learn · APIs
 
-# 📚 Currently Learning
+### 🌱 LoRa Smart Irrigation
+An IoT-based smart irrigation project combining environmental monitoring, wireless communication, and AI-based optimization to improve water consumption.
 
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Data Science
-- Big Data
-- Artificial Intelligence
-- Model Evaluation
-- Data Visualization
+**Technologies:** Python · IoT · LoRa · Machine Learning · Data Analysis
 
----
+### 📊 Business Intelligence & Data Warehouse
+Designed a data warehouse and implemented ETL processes to transform raw data into structured information for analytical reporting.
 
-# 📂 Featured Projects
-
-### 🧠 Moroccan Sentiment Analysis
-
-- Natural Language Processing
-- Machine Learning
-- Darija & Arabizi
-- JSON APIs
-- Data preprocessing
-- Sentiment classification
-
----
+**Technologies:** SQL Server · SSIS · SSAS · SSRS · OLAP
 
 ### ⚽ FIFA World Cup Match Prediction
+A machine learning project exploring historical football data to predict match outcomes and evaluate predictive models.
 
-Machine Learning project predicting football match outcomes using historical datasets.
+**Technologies:** Python · Pandas · Scikit-learn · Machine Learning
 
 ---
 
-# 📊 GitHub Stats
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
+</p>
+
+### Data Science & AI
+
+- Python
+- Pandas & NumPy
+- Scikit-learn
+- Machine Learning
+- Natural Language Processing
+- Data Preprocessing & Visualization
+- Model Evaluation
+
+### Databases & Data Engineering
+
+- SQL & PL/SQL
+- MySQL
+- SQL Server
+- Data Warehousing
+- ETL Pipelines
+- SSIS / SSAS / SSRS
+
+### Development & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,fastapi,mysql" />
+</p>
+
+- Git & GitHub
+- Jupyter Notebook
+- Google Colab
+- REST APIs
+- JSON
+- Docker
+
+---
+
+## 📚 Currently Exploring
+
+- Deep Learning
+- Computer Vision
+- Large Language Models
+- Advanced NLP
+- Big Data Technologies
+- Cloud Data Warehousing
+- Model Interpretability & Explainable AI
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hibatallahatourabi&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hibatallahatourabi&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hibatallahatourabi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hibatallahatourabi&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hibatallahatourabi&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
 
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hibatallahatourabi&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hibatallahatourabi&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</p>
-
----
-
-# 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hibatallahatourabi&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-# 🌟 Interests
-
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 💬 Natural Language Processing
-- 📊 Data Science
-- 📈 Data Analytics
-- ☁️ Big Data
-- 🐍 Python Development
-
----
-
-# 📫 Connect with Me
+## 🤝 Let's Connect
 
 <p align="left">
-
-<a href="https://github.com/hibatallahatourabi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/hibatallahatourabi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
-
----
-
-
-
----
 
 📍 Morocco
 
-🎓 Big Data & AI Engineering Student — Université Internationale de Rabat (UIR)
-
 ---
 
-<h3 align="center">
-Building AI solutions, one project at a time 🚀
-</h3>
-
 <p align="center">
-<i>Artificial Intelligence • Machine Learning • NLP • Data Science • Python</i>
+  <i>Learning, experimenting, and building intelligent solutions.</i>
+  <br/>
+  **AI · Machine Learning · NLP · Data Engineering**
 </p>
